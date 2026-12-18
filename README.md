@@ -48,7 +48,7 @@ Full sample: [example-output.md](local-prospect-brief/example-output.md)
 **Claude Code:** copy the `local-prospect-brief` folder to `~/.claude/skills/`
 
 ```bash
-git clone https://github.com/<your-username>/local-prospect-brief.git
+git clone https://github.com/Nboschetto9398/local-prospect-brief.git
 cp -r local-prospect-brief/local-prospect-brief ~/.claude/skills/
 ```
 
